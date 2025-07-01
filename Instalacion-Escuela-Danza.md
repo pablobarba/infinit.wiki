@@ -1,4 +1,8 @@
-instalar WAMP(windows php mysql) o LAMP(linux php mysql)
+instalar XAMPP(windows php mysql) 
+link: https://www.apachefriends.org/es/index.html
+![image](https://github.com/user-attachments/assets/89b5596f-6868-4a00-9f64-43da5270c3bd)
+
+ LAMP(linux php mysql)
 
 `sudo apt install -y apache2 mysql-server php libapache2-mod-php php-mysql`
 
