@@ -1,9 +1,15 @@
 ### INSTALACIÓN SERVIDOR LOCAL
 
-instalar XAMPP(windows php mysql) 
-
-link: https://www.apachefriends.org/es/index.html
+## Windows
+Instalamos XAMPP(que contien php y mysql) desde la suguiente url: [XAMPP](https://www.apachefriends.org/es/index.html)
 ![image](https://github.com/user-attachments/assets/89b5596f-6868-4a00-9f64-43da5270c3bd)
+
+En el archivo .exe descargado damos click a siguiente hasta finalizar la instalación.
+Veremos el programa ya instalado y para levantar nuestro servidor local es necesario inciar los servicios de PHP y mySql tal como se ve en la imagen.
+
+## Descarga o copia de app en nuestro servidor local
+
+
 
  LAMP(linux php mysql)
 
