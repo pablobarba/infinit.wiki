@@ -1,5 +1,5 @@
 instalar WAMP(windows php mysql) o LAMP(linux php mysql)
-
+`sudo apt install -y apache2 mysql-server php libapache2-mod-php php-mysql`
 
 fuentes: https://github.com/pablobarba/infinit.git
 git clone https://github.com/pablobarba/infinit.git
