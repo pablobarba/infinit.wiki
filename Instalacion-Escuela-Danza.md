@@ -1,4 +1,4 @@
-### > INSTALACIÓN SERVIDOR LOCAL
+### INSTALACIÓN SERVIDOR LOCAL
 
 instalar XAMPP(windows php mysql) 
 
