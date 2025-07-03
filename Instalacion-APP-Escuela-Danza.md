@@ -53,19 +53,27 @@ Si, se presentan el inconveniente de no poder ingresar con un usuario a nuestro 
 Abrimos la terminal (buscamos el programa cmd en windows) ejecutamos el comando mysql
 ![image](https://github.com/user-attachments/assets/22926d5f-d7ad-4701-a116-f1d913846ec2)
 
-![image](https://github.com/user-attachments/assets/a50d61e6-974e-44a9-a207-e23376ab5f11)
 
-
-### ¿Si no puedo restaurar mi base de datos porque da error?
 
 y a continuacion lanzamos los siguientes comandos:
 `CREATE USER 'admin'@'localhost' IDENTIFIED BY '1234';`
+
 `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';`
+
 `GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost' WITH GRANT OPTION;`
+
 `FLUSH PRIVILEGES;`
+
 `EXIT;`
 
-Con esto podriamos accedes al ambiente http://localhost/phpmyadmin 
+
+![image](https://github.com/user-attachments/assets/a50d61e6-974e-44a9-a207-e23376ab5f11)
+
+
+Con esto podriamos accedes al ambiente http://localhost/phpmyadmin con usuario admin password 1234
+
+### ¿Si no puedo restaurar mi base de datos porque da error?
+
 
 
  LAMP(linux php mysql)
