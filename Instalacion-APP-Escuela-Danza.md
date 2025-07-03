@@ -14,17 +14,58 @@ Veremos el programa ya instalado y para levantar nuestro servidor local es neces
 
 El paquete de la aplicacion se puede bajar desde el siguiente link:
 
+file:///home/pbarba/Documents/infinit.zip
+
 Necesitamos pegar el programa en la siguiente ruta: **c/xampp/htdocs**
 En esta ruta pegamos nuestro proyecto descargado.
 
+![image](https://github.com/user-attachments/assets/7d93f71f-5666-4cdd-b577-0c6e1a387178)
 
-Si se quiere tambien se puede descargar el proyecto junto con su codigo fuente (previo a pegar el proyecto en la carpeta es necesario instalar dependencias: composer, node)
-fuentes: https://github.com/pablobarba/infinit.git
+
+
+Si se quiere tambien se puede descargar el proyecto junto con su codigo fuente.
+
+**Codigo Fuente: https://github.com/pablobarba/infinit.git**
+
+Para ello necesitamos instalar [GIT](https://git-scm.com/downloads/win), nos posicionamos en la carpeta **c/xampp/htdocs** y ejecutamos el siguiente comando desde la terminal:
 
 git clone https://github.com/pablobarba/infinit.git
 
+Luego instalar dependencias de composer, laravel, npm en su ultima version y ejecutar npm run build.
+Agregar archivo .env con la configuracion que se desea (Por default se puede tomar la del paquete adjunto arriba).
+
+## Base de Datos
+
+En la instalacion de xampp ya se instala por defecto el motor de base de datos mysql, podemos entrar a **http://localhost/phpmyadmin** para gestionar nuestras bases de datos locales, usamos usuario root sin password (si hay problemas con la conexion mas abajo se encuentra solucion). Si el programa se sube a un servidor modificar la constraseña del usuario root por una segura (modificar archivo .env para que se establezca la conexion con la base de datos)
+La aplicacion trabaja con la base de datos infitit, con lo que en principio damos click a nueva e creamos la base de datos **infinit**
+
 ![image](https://github.com/user-attachments/assets/33272c4c-83aa-4f3a-8f0e-5eba760241b0)
 
+Damos click a la base **infinit**, sobre el modulo **Importar**, damos click al boton **Choose File** y buscamos nuestro archivo .sql del backup
+![image](https://github.com/user-attachments/assets/f3517094-f9fe-44aa-aaaa-3ffdf8d28320)
+![image](https://github.com/user-attachments/assets/44a161be-2f9c-4726-9ca1-9e621f888eb9)
+
+Dejo adjunto un archivo de backup que en su momento se genero para tener como modelo:
+file:///home/pbarba/Documents/infinit.sql
+
+### ¿Si no puedo entrar a http://localhost/phpmyadmin con usuario?
+Si, se presentan el inconveniente de no poder ingresar con un usuario a nuestro administrador de base de datos creamos un usuario para ingresar.
+Abrimos la terminal (buscamos el programa cmd en windows) ejecutamos el comando mysql
+![image](https://github.com/user-attachments/assets/22926d5f-d7ad-4701-a116-f1d913846ec2)
+
+![image](https://github.com/user-attachments/assets/a50d61e6-974e-44a9-a207-e23376ab5f11)
+
+
+### ¿Si no puedo restaurar mi base de datos porque da error?
+
+y a continuacion lanzamos los siguientes comandos:
+`CREATE USER 'admin'@'localhost' IDENTIFIED BY '1234';`
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';`
+`GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost' WITH GRANT OPTION;`
+`FLUSH PRIVILEGES;`
+`EXIT;`
+
+Con esto podriamos accedes al ambiente http://localhost/phpmyadmin 
 
 
  LAMP(linux php mysql)
@@ -39,7 +80,7 @@ var/www/html (linux)
 
 
 crear usuario phpmyadmin
-CREATE USER 'admin'@'localhost' IDENTIFIED BY 'tu_contraseña_segura';
+CREATE USER 'admin'@'localhost' IDENTIFIED BY '1234';
 GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 EXIT;
