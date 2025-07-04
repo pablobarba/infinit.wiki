@@ -74,7 +74,73 @@ Con esto podriamos accedes al ambiente http://localhost/phpmyadmin con usuario a
 
 ### ¿Si no puedo restaurar mi base de datos porque da error?
 
+Es probable que el archivo sql sea pesada y pese mas de lo permitido, podemos solucionar este incidente modificacion en el archivo **C:\xampp\php\php.ini **
+Abrimos como administrador buscamos y modificamos las siguientes lineas:
 
+`upload_max_filesize = 100M`
+
+`post_max_size = 100M`
+
+`max_execution_time = 300`
+
+`max_input_time = 300`
+
+`memory_limit = 256M`
+
+Luego volvemos a repetir el paso de restaurar base de datos:
+_Damos click a la base **infinit**, sobre el modulo **Importar**, damos click al boton **Choose File** y buscamos nuestro archivo .sql del backup_
+
+Con esto ya quedaria nuestra base de datos impactada.
+
+## Habilitar el archivo .htaccess para que la aplicación funcione correctamente
+
+Abrí el programa XAMPP y asegurate de que esté apagado (Apache detenido).
+
+Buscá el botón que dice "Explorer" (está al lado de los botones "Start/Stop").
+
+Se va a abrir una carpeta. Entrá a esta ruta:
+
+makefile
+Copiar
+Editar
+C:\xampp\apache\conf
+Buscá el archivo que se llama httpd.conf y abrilo con el Bloc de Notas.
+
+Usá la opción "Buscar" (Ctrl + F) y escribí:
+
+php
+Copiar
+Editar
+<Directory "C:/xampp/htdocs">
+Cuando lo encuentres, vas a ver algo como esto:
+
+apache
+Copiar
+Editar
+<Directory "C:/xampp/htdocs">
+    Options Indexes FollowSymLinks
+    AllowOverride None
+    Require all granted
+</Directory>
+Cambiá la línea que dice:
+
+css
+Copiar
+Editar
+AllowOverride None
+por:
+
+css
+Copiar
+Editar
+AllowOverride All
+Guardá el archivo (Archivo > Guardar) y cerralo.
+
+Volvé a XAMPP y hacé clic en Start para iniciar Apache.
+
+
+
+------
 
  LAMP(linux php mysql)
 
