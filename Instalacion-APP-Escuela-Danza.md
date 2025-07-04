@@ -124,3 +124,7 @@ Finalmente accedemos a http://localhost/infinit/public/ y esta seria la ruta don
 Volvé a XAMPP y hacé clic en Start para iniciar Apache.
 
 
+## Sugerencias si se quiere subir a un servidor
+
+En desarrollo
+
