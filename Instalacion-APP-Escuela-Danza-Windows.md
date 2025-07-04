@@ -45,17 +45,20 @@ Agregar archivo .env con la configuracion que se desea (Por default se puede tom
 
 ## Base de Datos
 
-En la instalacion de xampp ya se instala por defecto el motor de base de datos mysql, podemos entrar a **http://localhost/phpmyadmin** para gestionar nuestras bases de datos locales, usamos usuario root sin password (si hay problemas con la conexion mas abajo se encuentra solucion). Si el programa se sube a un servidor modificar la contraseña del usuario root por una segura (modificar archivo .env para que se establezca la conexion con la base de datos)
-La aplicacion trabaja con la base de datos infitit, con lo que en principio damos click a nueva y creamos la base de datos **infinit**
+En la instalacion de xampp ya se instala por defecto el motor de base de datos mysql, podemos entrar a **http://localhost/phpmyadmin** para gestionar nuestras bases de datos locales, usamos usuario root sin password (si hay problemas con la conexion mas abajo se encuentra solucion).
+La aplicacion trabaja con la base de datos **infinit**, con lo que damos click al boton nueva y creamos la base de datos **infinit**
 
 ![image](https://github.com/user-attachments/assets/33272c4c-83aa-4f3a-8f0e-5eba760241b0)
+
+
+_NOTA: Si el programa se sube a un servidor modificar la contraseña del usuario root por una segura (modificar archivo .env para que se establezca la conexion con la base de datos)_
 
 Damos click a la base **infinit**, sobre el modulo **Importar**, damos click al boton **Choose File** y buscamos nuestro archivo .sql del backup
 ![image](https://github.com/user-attachments/assets/f3517094-f9fe-44aa-aaaa-3ffdf8d28320)
 ![image](https://github.com/user-attachments/assets/44a161be-2f9c-4726-9ca1-9e621f888eb9)
 
 Dejo adjunto un archivo de backup que en su momento se genero para tener como modelo:
-file:///home/pbarba/Documents/infinit.sql
+[BACKUP BASE DATOS ](https://drive.google.com/file/d/1nlKMXrNHqC1p4bRRRDzYmj44aOjiAivS/view?usp=drive_link)
 
 ### ¿Si no puedo entrar a http://localhost/phpmyadmin con usuario?
 Si, se presentan el inconveniente de no poder ingresar con un usuario a nuestro administrador de base de datos creamos un usuario para ingresar.
