@@ -86,7 +86,7 @@ Abrimos como administrador buscamos y modificamos las siguientes lineas:
 `max_input_time = 300`
 
 `memory_limit = 256M`
-
+Guardamos y cerramos el archivo.
 Luego volvemos a repetir el paso de restaurar base de datos:
 _Damos click a la base **infinit**, sobre el modulo **Importar**, damos click al boton **Choose File** y buscamos nuestro archivo .sql del backup_
 
@@ -94,25 +94,29 @@ Con esto ya quedaria nuestra base de datos impactada.
 
 ## Habilitar el archivo .htaccess para que la aplicación funcione correctamente
 
-Abrí el programa XAMPP y asegurate de que esté apagado (Apache detenido).
+Abrir el programa XAMPP y asegurarse de que esté apagado (Damos click a 'Stop' al servicio Apache y mysql).
+![image](https://github.com/user-attachments/assets/b74e04e2-49c6-424b-950a-47f12ab314fe)
 
-Buscá el botón que dice "Explorer" (está al lado de los botones "Start/Stop").
 
-Se va a abrir una carpeta. Entrá a esta ruta:
+Buscamos en la siguiente ruta **C:\xampp\apache\conf** el archivo que se llama httpd.conf y abrilo con el Bloc de Notas.
 
-makefile
-Copiar
-Editar
-C:\xampp\apache\conf
-Buscá el archivo que se llama httpd.conf y abrilo con el Bloc de Notas.
+Usar la opción "Buscar" (Ctrl + F o Ctrl + B) y escribí lo siguiente:
 
-Usá la opción "Buscar" (Ctrl + F) y escribí:
+`<Directory "C:/xampp/htdocs">`
 
-php
-Copiar
-Editar
-<Directory "C:/xampp/htdocs">
-Cuando lo encuentres, vas a ver algo como esto:
+Cuando se encuentre se visualizara similar a lo siguiente:
+![image](https://github.com/user-attachments/assets/8caa2971-4e1c-408b-a25d-75ce512ce692)
+
+En la linea que figura `**AllowOverride None**` la cambiamos por `**AllowOverride All**`
+Tal cual se ve en la siguiente imagen
+![image](https://github.com/user-attachments/assets/f13b340f-4164-4e57-9913-faca3c0a6e22)
+
+Volvemos a abrir el programa XAMPP y damos start a los servicio Apache y MySql.
+
+Finalmente accedemos a http://localhost/infinit/public/ y esta seria la ruta donde accedemos al programa.
+
+![image](https://github.com/user-attachments/assets/8e4da39f-3a53-411d-acdc-13c3e3f177c7)
+
 
 apache
 Copiar
