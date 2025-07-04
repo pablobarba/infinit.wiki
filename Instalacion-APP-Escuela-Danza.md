@@ -121,28 +121,6 @@ Finalmente accedemos a http://localhost/infinit/public/ y esta seria la ruta don
 ![image](https://github.com/user-attachments/assets/8e4da39f-3a53-411d-acdc-13c3e3f177c7)
 
 
-apache
-Copiar
-Editar
-<Directory "C:/xampp/htdocs">
-    Options Indexes FollowSymLinks
-    AllowOverride None
-    Require all granted
-</Directory>
-Cambiá la línea que dice:
-
-css
-Copiar
-Editar
-AllowOverride None
-por:
-
-css
-Copiar
-Editar
-AllowOverride All
-Guardá el archivo (Archivo > Guardar) y cerralo.
-
 Volvé a XAMPP y hacé clic en Start para iniciar Apache.
 
 
