@@ -4,7 +4,7 @@ El siguiente documento es una guia paso a paso de la instalacion de la APP Escue
 
 ## Instalacion de XAMPP e inicio
 
-Instalamos XAMPP(que contien php y mysql) desde la suguiente url: [XAMPP](https://www.apachefriends.org/es/index.html)
+Instalamos XAMPP(que incluye PHP y MySQL) desde el siguiente enlace: [XAMPP](https://www.apachefriends.org/es/index.html)
 ![image](https://github.com/user-attachments/assets/89b5596f-6868-4a00-9f64-43da5270c3bd)
 
 En el archivo .exe descargado damos click a siguiente hasta finalizar la instalación.
@@ -17,7 +17,8 @@ Veremos el programa ya instalado y para levantar nuestro servidor local es neces
 
 El paquete de la aplicacion se puede bajar desde el siguiente link:
 
-file:///home/pbarba/Documents/infinit.zip
+[infinit.zip](https://drive.google.com/file/d/1ZDxZ55QL16GDIMvcf2LjZRAv_jy4p_5o/view?usp=sharing)
+
 
 Necesitamos pegar el programa en la siguiente ruta: **c/xampp/htdocs**
 En esta ruta pegamos nuestro proyecto descargado.
@@ -37,10 +38,15 @@ git clone https://github.com/pablobarba/infinit.git
 Luego instalar dependencias de composer, laravel, npm en su ultima version y ejecutar npm run build.
 Agregar archivo .env con la configuracion que se desea (Por default se puede tomar la del paquete adjunto arriba).
 
+`npm install`
+
+`composer install`
+
+
 ## Base de Datos
 
-En la instalacion de xampp ya se instala por defecto el motor de base de datos mysql, podemos entrar a **http://localhost/phpmyadmin** para gestionar nuestras bases de datos locales, usamos usuario root sin password (si hay problemas con la conexion mas abajo se encuentra solucion). Si el programa se sube a un servidor modificar la constraseña del usuario root por una segura (modificar archivo .env para que se establezca la conexion con la base de datos)
-La aplicacion trabaja con la base de datos infitit, con lo que en principio damos click a nueva e creamos la base de datos **infinit**
+En la instalacion de xampp ya se instala por defecto el motor de base de datos mysql, podemos entrar a **http://localhost/phpmyadmin** para gestionar nuestras bases de datos locales, usamos usuario root sin password (si hay problemas con la conexion mas abajo se encuentra solucion). Si el programa se sube a un servidor modificar la contraseña del usuario root por una segura (modificar archivo .env para que se establezca la conexion con la base de datos)
+La aplicacion trabaja con la base de datos infitit, con lo que en principio damos click a nueva y creamos la base de datos **infinit**
 
 ![image](https://github.com/user-attachments/assets/33272c4c-83aa-4f3a-8f0e-5eba760241b0)
 
@@ -77,7 +83,7 @@ Con esto podriamos accedes al ambiente http://localhost/phpmyadmin con usuario a
 
 ### ¿Si no puedo restaurar mi base de datos porque da error?
 
-Es probable que el archivo sql sea pesada y pese mas de lo permitido, podemos solucionar este incidente modificacion en el archivo **C:\xampp\php\php.ini **
+Es probable que el archivo SQL sea pesado y supere el tamaño maximo permitido. Podemos solucionar este incidente modificando el archivo **C:\xampp\php\php.ini **
 Abrimos como administrador buscamos y modificamos las siguientes lineas:
 
 `upload_max_filesize = 100M`
@@ -93,7 +99,7 @@ Guardamos y cerramos el archivo.
 Luego volvemos a repetir el paso de restaurar base de datos:
 _Damos click a la base **infinit**, sobre el modulo **Importar**, damos click al boton **Choose File** y buscamos nuestro archivo .sql del backup_
 
-Con esto ya quedaria nuestra base de datos impactada.
+Con esto ya quedaria nuestra base de datos importada.
 
 ## Habilitar el archivo .htaccess para que la aplicación funcione correctamente
 
